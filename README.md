@@ -32,4 +32,4 @@ Revenue, funnel, unit-economics and retention analysis of a subscription-based l
 | `Dashboards_printscreens_MidTermProject_OMarynych.pdf` | Screenshots of the Power BI dashboards |
 | `Revenue Analysis Dashboard.pbix` | Power BI dashboard (MRR, funnel, cohort retention heatmap with country/channel filters) |
 | `SQLqueries_MidTermProject_OMarynych.pdf` | SQL queries used for data extraction and funnel calculations |
-| `Report_v2.xlsx` | Excel workbook with calculations (funnel, unit economics, cohorts) |
+| `MidTermProject_Calculations_OMarynych.xlsx` | Excel workbook with calculations (funnel, unit economics, cohorts) |
